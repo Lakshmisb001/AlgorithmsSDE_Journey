@@ -1,0 +1,6 @@
+
+# Ignore compiled Java files
+*.class
+
+# Ignore JVM crash logs
+hs_err_pid*.log
