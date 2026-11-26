@@ -95,6 +95,8 @@ public class EvenOdd
       EvenOdd O = new EvenOdd();
       boolean result = O.isEven(x);
       System.out.println(result);
+
+      sc.close();
     }
 
 }

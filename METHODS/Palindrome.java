@@ -53,6 +53,8 @@ public class Palindrome {
       Palindrome O = new Palindrome();
       String c = O.Pa(x);
       System.out.println(c);
+
+      sc.close();
     } 
 
 

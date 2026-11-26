@@ -30,5 +30,6 @@ public class MultiplicationTable
         i++;
       }while(i <= 10);
 
+      sc.close();
     }
 }

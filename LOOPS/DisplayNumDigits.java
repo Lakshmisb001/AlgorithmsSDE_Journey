@@ -16,5 +16,6 @@ public class DisplayNumDigits
       }
        System.out.println(num); // 0
        System.out.println("Loop ends if num = 0");
+       sc.close();
     }
 }

@@ -1,6 +1,5 @@
 package LOOPS;
 
-import java.util.Scanner;
 
 public class Do {
     public static void main(String[] args)

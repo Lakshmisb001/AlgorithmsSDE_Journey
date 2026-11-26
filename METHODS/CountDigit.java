@@ -46,5 +46,6 @@ public class CountDigit {
 
        int Count= O.digit(x);
        System.out.println(Count);
+       sc.close();
     }
 }

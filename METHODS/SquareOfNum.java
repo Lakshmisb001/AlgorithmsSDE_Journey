@@ -33,6 +33,7 @@ public class SquareOfNum
       SquareOfNum O = new SquareOfNum();
        int num = O.square(x);
        System.out.println(num);
+       sc.close();
     }
 
 

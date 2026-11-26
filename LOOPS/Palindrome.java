@@ -26,5 +26,7 @@ public class Palindrome
      {
         System.out.println("Not palindrome");
       }
+
+      sc.close();
     }
 }

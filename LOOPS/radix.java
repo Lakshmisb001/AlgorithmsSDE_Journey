@@ -33,5 +33,6 @@ public class radix
       }
      
     }
+    sc.close();
   } 
 }

@@ -1,23 +1,30 @@
-package ARRAY;
-
 public class LinearSearch {
-
-     boolean search(int[] arr , int key)
-    {
-      for(int x : arr)
-      {
-        if(x == key)
+    public static void linearSearch(int[] array, int key)
         {
-         return true;
+            //let assume that we still didnt get the key so use boolean
+
+            boolean found = false;
+
+            for(int i = 0; i < array.length; i++)
+            {
+                if(array[i] == key)
+                {
+                    System.out.println("Element Found At Index : " + i);
+                    found = true;
+                    break;
+                }
+            }
+            if(found == false)
+            {
+                System.out.println("Element not found");
+            }
         }
-      }
-      return false;
-    }
-    public static void main(String[] args)
-    {
-       int[] arr = {10,20,30,40,50};
-        LinearSearch obj = new LinearSearch();
-        System.out.println(obj.search(arr , 30)); // true
-        System.out.println(obj.search(arr , 60)); // false
-    }
+
+        public static void main(String[] args)
+        {
+            int[] array = { 10, 20, 30, 40, 50 }; // 40 is at index 3
+            int key = 40;
+
+            linearSearch(array,key);
+        }
 }

@@ -31,7 +31,7 @@ public class CountDigits {
      // without using modulus
 
      
-
+      sc.close();
 
     }
 }

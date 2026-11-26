@@ -11,6 +11,7 @@ public class Factorial {
              Fact = Fact * i;
         }    
         System.out.println(" Factorial of the " + num + " is " + Fact);
+        sc.close();
     }
 }
 /* 

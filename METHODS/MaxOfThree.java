@@ -52,6 +52,6 @@ public class MaxOfThree {
       MaxOfThree O = new MaxOfThree();
       String Status = O.max(x,y,z);
       System.out.println("Larger number is " + Status);
-
+       sc.close();
     }
 }

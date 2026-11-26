@@ -1,4 +1,4 @@
-package ARRAY;
+//package ARRAY;
 import java.util.*;
 public class AverageofArray {
 
@@ -29,7 +29,6 @@ public class AverageofArray {
         AverageofArray obj = new AverageofArray();
         System.out.println(obj.Average(arr));
 
-
-
+        sc.close();
     }
 }

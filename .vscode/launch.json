@@ -1,0 +1,2009 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "QueueArrayMain",
+            "request": "launch",
+            "mainClass": "QUEUE.QueueArrayMain",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "StackLinkedListMain",
+            "request": "launch",
+            "mainClass": "STACK.StackLinkedListMain",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "StackMain",
+            "request": "launch",
+            "mainClass": "STACK.StackMain",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "DecodeCompString",
+            "request": "launch",
+            "mainClass": "LearnStrings.DecodeCompString",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "RegexPractice",
+            "request": "launch",
+            "mainClass": "Regex.RegexPractice",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ispalindromeLeetcode125Approach3",
+            "request": "launch",
+            "mainClass": "LearnStrings.ispalindromeLeetcode125Approach3",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ispalindromeLeetcode125Approach2",
+            "request": "launch",
+            "mainClass": "LearnStrings.ispalindromeLeetcode125Approach2",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ispalindromeLeetCode125",
+            "request": "launch",
+            "mainClass": "LearnStrings.ispalindromeLeetCode125",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "RegexPractice",
+            "request": "launch",
+            "mainClass": "LearnStrings.RegexPractice",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "StringBuilderAndBufferMethods",
+            "request": "launch",
+            "mainClass": "LearnStrings.StringBuilderAndBufferMethods",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "RegMetaCharsAndQuantifiers",
+            "request": "launch",
+            "mainClass": "Regex.RegMetaCharsAndQuantifiers",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "RegMetaChars",
+            "request": "launch",
+            "mainClass": "Regex.RegMetaChars",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Regex",
+            "request": "launch",
+            "mainClass": "Regex.Regex",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "MostVotes",
+            "request": "launch",
+            "mainClass": "CHAR_ARRAY_PRACTICE.MostVotes",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Learn_Strings",
+            "request": "launch",
+            "mainClass": "LearnStrings.Learn_Strings",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ReverseWord",
+            "request": "launch",
+            "mainClass": "LearnStrings.ReverseWord",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "LengthOfLastWord",
+            "request": "launch",
+            "mainClass": "LearnStrings.LengthOfLastWord",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "LargeChar",
+            "request": "launch",
+            "mainClass": "LearnStrings.LargeChar",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "DemoStrArr",
+            "request": "launch",
+            "mainClass": "CHAR_ARRAY.DemoStrArr",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Demonstartion",
+            "request": "launch",
+            "mainClass": "CHAR_ARRAY.Demonstartion",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "DemonstartionOfDefalutValue",
+            "request": "launch",
+            "mainClass": "CHAR_ARRAY.DemonstartionOfDefalutValue",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "BoundaryElements",
+            "request": "launch",
+            "mainClass": "TWOdARRAY.BoundaryElements",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "MatrixMultiplication",
+            "request": "launch",
+            "mainClass": "TWOdARRAY.MatrixMultiplication",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "BraceProblem",
+            "request": "launch",
+            "mainClass": "STACK.BraceProblem",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "TestStack",
+            "request": "launch",
+            "mainClass": "STACK.TestStack",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "TwoDArrayMinEven",
+            "request": "launch",
+            "mainClass": "TWOdARRAY.TwoDArrayMinEven",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SumOfEachColumn",
+            "request": "launch",
+            "mainClass": "TWOdARRAY.SumOfEachColumn",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "TwoDarray",
+            "request": "launch",
+            "mainClass": "TWOdARRAY.TwoDarray",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ScalarMultiplication",
+            "request": "launch",
+            "mainClass": "TWOdARRAY.ScalarMultiplication",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SearchKey",
+            "request": "launch",
+            "mainClass": "TWOdARRAY.SearchKey",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "FindEvenOddCount",
+            "request": "launch",
+            "mainClass": "TWOdARRAY.FindEvenOddCount",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "FindMax",
+            "request": "launch",
+            "mainClass": "TWOdARRAY.FindMax",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SumOfElements",
+            "request": "launch",
+            "mainClass": "TWOdARRAY.SumOfElements",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Print2dArray",
+            "request": "launch",
+            "mainClass": "TWOdARRAY.Print2dArray",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "JaggedArray",
+            "request": "launch",
+            "mainClass": "JaggedArray",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Print2dArray",
+            "request": "launch",
+            "mainClass": "Print2dArray",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Print2Darray",
+            "request": "launch",
+            "mainClass": "Print2Darray",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "RETURN",
+            "request": "launch",
+            "mainClass": "RETURN",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "QuickSort",
+            "request": "launch",
+            "mainClass": "QuickSort",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "CountEvenDigitsofNum",
+            "request": "launch",
+            "mainClass": "CountEvenDigitsofNum",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SelectionSort",
+            "request": "launch",
+            "mainClass": "SelectionSort",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "MergeSort",
+            "request": "launch",
+            "mainClass": "MergeSort",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Factorial",
+            "request": "launch",
+            "mainClass": "RECURSION.Factorial",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SumoffirstNnum",
+            "request": "launch",
+            "mainClass": "RECURSION.SumoffirstNnum",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ReverseTheNum",
+            "request": "launch",
+            "mainClass": "RECURSION.ReverseTheNum",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SumOfDigits",
+            "request": "launch",
+            "mainClass": "RECURSION.SumOfDigits",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "CalculatePowerOfNum",
+            "request": "launch",
+            "mainClass": "RECURSION.CalculatePowerOfNum",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "CountFunctionCalls",
+            "request": "launch",
+            "mainClass": "RECURSION.CountFunctionCalls",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "PrintNtoOne",
+            "request": "launch",
+            "mainClass": "RECURSION.PrintNtoOne",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Rec2",
+            "request": "launch",
+            "mainClass": "RECURSION.Rec2",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Rec1",
+            "request": "launch",
+            "mainClass": "RECURSION.Rec1",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Recursion",
+            "request": "launch",
+            "mainClass": "RECURSION.Recursion",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "MostVotes",
+            "request": "launch",
+            "mainClass": "STRING_ARRAY.MostVotes",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SameLetters",
+            "request": "launch",
+            "mainClass": "STRING_ARRAY.SameLetters",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ConcatArray",
+            "request": "launch",
+            "mainClass": "STRING_ARRAY.ConcatArray",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "CheckPalindrome",
+            "request": "launch",
+            "mainClass": "STRING_ARRAY.CheckPalindrome",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "MoveAlphabet",
+            "request": "launch",
+            "mainClass": "STRING_ARRAY.MoveAlphabet",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SumOfDigits",
+            "request": "launch",
+            "mainClass": "STRING_ARRAY.SumOfDigits",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "CountOfGivenChar",
+            "request": "launch",
+            "mainClass": "STRING_ARRAY.CountOfGivenChar",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "EncryptionDecryption",
+            "request": "launch",
+            "mainClass": "STRING_ARRAY.EncryptionDecryption",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "charArray",
+            "request": "launch",
+            "mainClass": "STRING_ARRAY.charArray",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "NumberOfWordsInArray",
+            "request": "launch",
+            "mainClass": "STRING_ARRAY.NumberOfWordsInArray",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "AverageOfArrays",
+            "request": "launch",
+            "mainClass": "AverageOfArrays",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "HighScorePlayer",
+            "request": "launch",
+            "mainClass": "HighScorePlayer",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "MoneySaved",
+            "request": "launch",
+            "mainClass": "MoneySaved",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "PresentArray",
+            "request": "launch",
+            "mainClass": "PresentArray",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "GetBigElementInArray",
+            "request": "launch",
+            "mainClass": "GetBigElementInArray",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "CompareMarks",
+            "request": "launch",
+            "mainClass": "CompareMarks",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "OverWithMostRuns",
+            "request": "launch",
+            "mainClass": "OverWithMostRuns",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SignChange",
+            "request": "launch",
+            "mainClass": "SignChange",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SumOfEveryElement",
+            "request": "launch",
+            "mainClass": "SumOfEveryElement",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "CalculatePalindrome",
+            "request": "launch",
+            "mainClass": "CalculatePalindrome",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SumOfFirstAndLast",
+            "request": "launch",
+            "mainClass": "SumOfFirstAndLast",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "IsArrayInIncreasingOrder",
+            "request": "launch",
+            "mainClass": "IsArrayInIncreasingOrder",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "NegativeReplacedByZero",
+            "request": "launch",
+            "mainClass": "NegativeReplacedByZero",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "GetInfoOfDailySteps",
+            "request": "launch",
+            "mainClass": "GetInfoOfDailySteps",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ValidPassword",
+            "request": "launch",
+            "mainClass": "STRING_ARRAY.ValidPassword",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Inserstion",
+            "request": "launch",
+            "mainClass": "Inserstion",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "LowerToUpper",
+            "request": "launch",
+            "mainClass": "STRING_ARRAY.LowerToUpper",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "CountVowelsConsonents",
+            "request": "launch",
+            "mainClass": "STRING_ARRAY.CountVowelsConsonents",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "NumberClosestToAverage",
+            "request": "launch",
+            "mainClass": "NumberClosestToAverage",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "CountDivisibleBy3And5",
+            "request": "launch",
+            "mainClass": "CountDivisibleBy3And5",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "TransformOddEven",
+            "request": "launch",
+            "mainClass": "TransformOddEven",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "CountHotterDays",
+            "request": "launch",
+            "mainClass": "CountHotterDays",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SumEvenPositions",
+            "request": "launch",
+            "mainClass": "SumEvenPositions",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "sumEvenPositions",
+            "request": "launch",
+            "mainClass": "sumEvenPositions",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "CountPassedStudents",
+            "request": "launch",
+            "mainClass": "CountPassedStudents",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "DiffOfLargeAndSmall",
+            "request": "launch",
+            "mainClass": "DiffOfLargeAndSmall",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "filterNumbers",
+            "request": "launch",
+            "mainClass": "filterNumbers",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Solution",
+            "request": "launch",
+            "mainClass": "Solution",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "HeightChecker",
+            "request": "launch",
+            "mainClass": "HeightChecker",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "CampareOneWithAll",
+            "request": "launch",
+            "mainClass": "CampareOneWithAll",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "BubbleSort",
+            "request": "launch",
+            "mainClass": "BubbleSort",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "BinarySearh",
+            "request": "launch",
+            "mainClass": "BinarySearh",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "CampareArrayElements",
+            "request": "launch",
+            "mainClass": "CampareArrayElements",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "LinearSearchForEach",
+            "request": "launch",
+            "mainClass": "LinearSearchForEach",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Campare",
+            "request": "launch",
+            "mainClass": "Campare",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "LinearSearch",
+            "request": "launch",
+            "mainClass": "LinearSearch",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ArrayDemo",
+            "request": "launch",
+            "mainClass": "ArrayDemo",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Insert",
+            "request": "launch",
+            "mainClass": "LINKEDLIST.Insert",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SinglyLinkedList",
+            "request": "launch",
+            "mainClass": "LINKEDLIST.SinglyLinkedList",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "PracticeArray",
+            "request": "launch",
+            "mainClass": "ARRAY.PracticeArray",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "FindMaxMin",
+            "request": "launch",
+            "mainClass": "ARRAY.FindMaxMin",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "FindMax",
+            "request": "launch",
+            "mainClass": "ARRAY.FindMax",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "AddMatrices",
+            "request": "launch",
+            "mainClass": "LAB.AddMatrices",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ForEachDemo",
+            "request": "launch",
+            "mainClass": "ARRAY.ForEachDemo",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "TwoPointerFromCenter",
+            "request": "launch",
+            "mainClass": "ALGORITHMS.TwoPointerFromCenter",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "TwoPointerApproch",
+            "request": "launch",
+            "mainClass": "ALGORITHMS.TwoPointerApproch",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "VariableArgumentsDemo",
+            "request": "launch",
+            "mainClass": "ARRAY.VariableArgumentsDemo",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "CountOfKey",
+            "request": "launch",
+            "mainClass": "ARRAY.CountOfKey",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ShowNames",
+            "request": "launch",
+            "mainClass": "ARRAY.ShowNames",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "countEven",
+            "request": "launch",
+            "mainClass": "ARRAY.countEven",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "VariableArguments",
+            "request": "launch",
+            "mainClass": "ARRAY.VariableArguments",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "FindSecondLargest",
+            "request": "launch",
+            "mainClass": "ARRAY.FindSecondLargest",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ElementDivisbleBy3",
+            "request": "launch",
+            "mainClass": "ARRAY.ElementDivisbleBy3",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "OccuranceOfNo",
+            "request": "launch",
+            "mainClass": "ARRAY.OccuranceOfNo",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "CountOfPNZ",
+            "request": "launch",
+            "mainClass": "ARRAY.CountOfPNZ",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "AverageofArray",
+            "request": "launch",
+            "mainClass": "ARRAY.AverageofArray",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "LinearSearch",
+            "request": "launch",
+            "mainClass": "ARRAY.LinearSearch",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ArrayDemo",
+            "request": "launch",
+            "mainClass": "VALUEandREFERNCE.ArrayDemo",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ArrayDemo",
+            "request": "launch",
+            "mainClass": "ARRAY.ArrayDemo",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Max",
+            "request": "launch",
+            "mainClass": "LOOPS.Max",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Sum",
+            "request": "launch",
+            "mainClass": "LOOPS.Sum",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Sum",
+            "request": "launch",
+            "mainClass": "ARRAY.Sum",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ForEach",
+            "request": "launch",
+            "mainClass": "LOOPS.ForEach",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ArrayEven",
+            "request": "launch",
+            "mainClass": "ARRAY.ArrayEven",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "UserLoginSystem",
+            "request": "launch",
+            "mainClass": "UserLoginSystem",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "minicalculator",
+            "request": "launch",
+            "mainClass": "minicalculator",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ElectricityBillGenerator",
+            "request": "launch",
+            "mainClass": "ElectricityBillGenerator",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "EmployeeSalaryCalculator",
+            "request": "launch",
+            "mainClass": "EmployeeSalaryCalculator",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "LibraryBookSearch",
+            "request": "launch",
+            "mainClass": "LibraryBookSearch",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "BankingMenu",
+            "request": "launch",
+            "mainClass": "BankingMenu",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ATMMenu",
+            "request": "launch",
+            "mainClass": "ATMMenu",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "StudentResultSystem",
+            "request": "launch",
+            "mainClass": "StudentResultSystem",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "PercentageCallsTotalMarks",
+            "request": "launch",
+            "mainClass": "PercentageCallsTotalMarks",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "AverageCallsSum",
+            "request": "launch",
+            "mainClass": "AverageCallsSum",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "CubeCallsSquare",
+            "request": "launch",
+            "mainClass": "CubeCallsSquare",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "PowerUsingMethod",
+            "request": "launch",
+            "mainClass": "PowerUsingMethod",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SearchFirstMatch",
+            "request": "launch",
+            "mainClass": "SearchFirstMatch",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "DaysInEachMonth",
+            "request": "launch",
+            "mainClass": "DaysInEachMonth",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Countdown",
+            "request": "launch",
+            "mainClass": "Countdown",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ASCIIValue",
+            "request": "launch",
+            "mainClass": "ASCIIValue",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "VowelConsonent",
+            "request": "launch",
+            "mainClass": "VowelConsonent",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "IncomeTaxSlab",
+            "request": "launch",
+            "mainClass": "IncomeTaxSlab",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "UserLogin",
+            "request": "launch",
+            "mainClass": "UserLogin",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "BankLoanEligibility",
+            "request": "launch",
+            "mainClass": "BankLoanEligibility",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "StudentPassFail",
+            "request": "launch",
+            "mainClass": "StudentPassFail",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SeniorCitizen",
+            "request": "launch",
+            "mainClass": "SeniorCitizen",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SeniorCitizen",
+            "request": "launch",
+            "mainClass": "PracticeQuestions.SeniorCitizen",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "MethodOverLoading",
+            "request": "launch",
+            "mainClass": "ARRAY.MethodOverLoading",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "StringPassing",
+            "request": "launch",
+            "mainClass": "ARRAY.StringPassing",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "PassObject",
+            "request": "launch",
+            "mainClass": "ARRAY.PassObject",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ReturnArray",
+            "request": "launch",
+            "mainClass": "ARRAY.ReturnArray",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ManyMethods",
+            "request": "launch",
+            "mainClass": "METHODS.ManyMethods",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Example",
+            "request": "launch",
+            "mainClass": "METHODS.Example",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "example",
+            "request": "launch",
+            "mainClass": "METHODS.example",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Diamond",
+            "request": "launch",
+            "mainClass": "PATTERN.Diamond",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Palindrome",
+            "request": "launch",
+            "mainClass": "METHODS.Palindrome",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "CountDigit",
+            "request": "launch",
+            "mainClass": "METHODS.CountDigit",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "MaxOfThree",
+            "request": "launch",
+            "mainClass": "METHODS.MaxOfThree",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "EvenOdd",
+            "request": "launch",
+            "mainClass": "METHODS.EvenOdd",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SquareOfNum",
+            "request": "launch",
+            "mainClass": "METHODS.SquareOfNum",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "AddNumbers",
+            "request": "launch",
+            "mainClass": "METHODS.AddNumbers",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "AddStatic",
+            "request": "launch",
+            "mainClass": "METHODS.AddStatic",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "OneObjectForAllMethod",
+            "request": "launch",
+            "mainClass": "METHODS.OneObjectForAllMethod",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ObjectForEachMethod",
+            "request": "launch",
+            "mainClass": "METHODS.ObjectForEachMethod",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ObjectForEach",
+            "request": "launch",
+            "mainClass": "METHODS.ObjectForEach",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "InstanceMethod",
+            "request": "launch",
+            "mainClass": "METHODS.InstanceMethod",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "WaysOfMethods",
+            "request": "launch",
+            "mainClass": "METHODS.WaysOfMethods",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "MethodVoid",
+            "request": "launch",
+            "mainClass": "METHODS.MethodVoid",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Methods",
+            "request": "launch",
+            "mainClass": "LOOPS.Methods",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "DowhileInsideWhile",
+            "request": "launch",
+            "mainClass": "LOOPS.DowhileInsideWhile",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "WhileInsideDoWhile",
+            "request": "launch",
+            "mainClass": "LOOPS.WhileInsideDoWhile",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "DoWhileInsideFor",
+            "request": "launch",
+            "mainClass": "LOOPS.DoWhileInsideFor",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ForInsideDoWhile",
+            "request": "launch",
+            "mainClass": "LOOPS.ForInsideDoWhile",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Pattern6",
+            "request": "launch",
+            "mainClass": "PATTERN.Pattern6",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Pattern5",
+            "request": "launch",
+            "mainClass": "PATTERN.Pattern5",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "pattern4",
+            "request": "launch",
+            "mainClass": "PATTERN.pattern4",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Pattern3",
+            "request": "launch",
+            "mainClass": "PATTERN.Pattern3",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Pattern2",
+            "request": "launch",
+            "mainClass": "PATTERN.Pattern2",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Pattern1",
+            "request": "launch",
+            "mainClass": "PATTERN.Pattern1",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Fibonacci",
+            "request": "launch",
+            "mainClass": "LOOPS.Fibonacci",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ForInsideWhile",
+            "request": "launch",
+            "mainClass": "LOOPS.ForInsideWhile",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "DoWhileInsideDoWhile",
+            "request": "launch",
+            "mainClass": "LOOPS.DoWhileInsideDoWhile",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "LoopInsideLoop",
+            "request": "launch",
+            "mainClass": "LOOPS.LoopInsideLoop",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "practicewhile",
+            "request": "launch",
+            "mainClass": "LOOPS.practicewhile",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "PrintingNumAndUsingBreak",
+            "request": "launch",
+            "mainClass": "LOOPS.PrintingNumAndUsingBreak",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Palindrome",
+            "request": "launch",
+            "mainClass": "LOOPS.Palindrome",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ReverseAllCase",
+            "request": "launch",
+            "mainClass": "LOOPS.ReverseAllCase",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "BreakAndContinue",
+            "request": "launch",
+            "mainClass": "LOOPS.BreakAndContinue",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "NestedLoop",
+            "request": "launch",
+            "mainClass": "LOOPS.NestedLoop",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ReverseDigits",
+            "request": "launch",
+            "mainClass": "LOOPS.ReverseDigits",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "CountDigits",
+            "request": "launch",
+            "mainClass": "LOOPS.CountDigits",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "DisplayNumDigits",
+            "request": "launch",
+            "mainClass": "LOOPS.DisplayNumDigits",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Factorial",
+            "request": "launch",
+            "mainClass": "LOOPS.Factorial",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "RadixAll",
+            "request": "launch",
+            "mainClass": "LOOPS.RadixAll",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Equal",
+            "request": "launch",
+            "mainClass": "Equal",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "campareEqual",
+            "request": "launch",
+            "mainClass": "campareEqual",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "radix",
+            "request": "launch",
+            "mainClass": "LOOPS.radix",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Do",
+            "request": "launch",
+            "mainClass": "LOOPS.Do",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "MultiplicationTable",
+            "request": "launch",
+            "mainClass": "LOOPS.MultiplicationTable",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "decresingOrder",
+            "request": "launch",
+            "mainClass": "LOOPS.decresingOrder",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "PowerOfTwo",
+            "request": "launch",
+            "mainClass": "LOOPS.PowerOfTwo",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SumOfNumbers",
+            "request": "launch",
+            "mainClass": "LOOPS.SumOfNumbers",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "PrintCubes",
+            "request": "launch",
+            "mainClass": "LOOPS.PrintCubes",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "PrintSquareOfNumbers",
+            "request": "launch",
+            "mainClass": "LOOPS.PrintSquareOfNumbers",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "MuliplesOfFive",
+            "request": "launch",
+            "mainClass": "LOOPS.MuliplesOfFive",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "PrintingOneToHundred",
+            "request": "launch",
+            "mainClass": "LOOPS.PrintingOneToHundred",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ReverseAlphabet",
+            "request": "launch",
+            "mainClass": "LOOPS.ReverseAlphabet",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ForDecrementByFive",
+            "request": "launch",
+            "mainClass": "LOOPS.ForDecrementByFive",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ForIncrementByThree",
+            "request": "launch",
+            "mainClass": "LOOPS.ForIncrementByThree",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "forloop",
+            "request": "launch",
+            "mainClass": "LOOPS.forloop",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "campareEqual",
+            "request": "launch",
+            "mainClass": "LOOPS.campareEqual",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Values",
+            "request": "launch",
+            "mainClass": "LOOPS.Values",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Calculator",
+            "request": "launch",
+            "mainClass": "LOOPS.Calculator",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Scholarship",
+            "request": "launch",
+            "mainClass": "LOOPS.Scholarship",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "HumanStage",
+            "request": "launch",
+            "mainClass": "LOOPS.HumanStage",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "largeOfThree",
+            "request": "launch",
+            "mainClass": "LOOPS.largeOfThree",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "largestOfTwo",
+            "request": "launch",
+            "mainClass": "LOOPS.largestOfTwo",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "LargestOfTwo",
+            "request": "launch",
+            "mainClass": "LOOPS.LargestOfTwo",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "EvenOdd",
+            "request": "launch",
+            "mainClass": "LOOPS.EvenOdd",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "CheckUpperCase",
+            "request": "launch",
+            "mainClass": "LOOPS.CheckUpperCase",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "positiveORnegative",
+            "request": "launch",
+            "mainClass": "LOOPS.positiveORnegative",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "login",
+            "request": "launch",
+            "mainClass": "LOOPS.login",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Holiday",
+            "request": "launch",
+            "mainClass": "LOOPS.Holiday",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "CollegeAdmission",
+            "request": "launch",
+            "mainClass": "LOOPS.CollegeAdmission",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Switch",
+            "request": "launch",
+            "mainClass": "LOOPS.Switch",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Reverse",
+            "request": "launch",
+            "mainClass": "Reverse",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SumOfDigits",
+            "request": "launch",
+            "mainClass": "SumOfDigits",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Operators",
+            "request": "launch",
+            "mainClass": "Operators",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "IncreDecreOperator",
+            "request": "launch",
+            "mainClass": "IncreDecreOperator",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ExractDigits",
+            "request": "launch",
+            "mainClass": "ExractDigits",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "daysConversion",
+            "request": "launch",
+            "mainClass": "daysConversion",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "cinema",
+            "request": "launch",
+            "mainClass": "cinema",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "campare",
+            "request": "launch",
+            "mainClass": "campare",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "BitwiseOperators",
+            "request": "launch",
+            "mainClass": "BitwiseOperators",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "conditional",
+            "request": "launch",
+            "mainClass": "LOOPS.conditional",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Exponenet",
+            "request": "launch",
+            "mainClass": "OPERATORS.Exponenet",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "BitwiseOperators",
+            "request": "launch",
+            "mainClass": "OPERATORS.BitwiseOperators",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "IncreDecreOperator",
+            "request": "launch",
+            "mainClass": "OPERATORS.IncreDecreOperator",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "AreaOfTriangle",
+            "request": "launch",
+            "mainClass": "SCANNER.AreaOfTriangle",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "addition",
+            "request": "launch",
+            "mainClass": "SCANNER.addition",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SumOfDigits",
+            "request": "launch",
+            "mainClass": "OPERATORS.SumOfDigits",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "daysConversion",
+            "request": "launch",
+            "mainClass": "OPERATORS.daysConversion",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Reverse",
+            "request": "launch",
+            "mainClass": "OPERATORS.Reverse",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "time",
+            "request": "launch",
+            "mainClass": "OPERATORS.time",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "movie",
+            "request": "launch",
+            "mainClass": "movie",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "cinema",
+            "request": "launch",
+            "mainClass": "OPERATORS.cinema",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "campare",
+            "request": "launch",
+            "mainClass": "OPERATORS.campare",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Float",
+            "request": "launch",
+            "mainClass": "OPERATORS.Float",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Operators",
+            "request": "launch",
+            "mainClass": "OPERATORS.Operators",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "StackFrames",
+            "request": "launch",
+            "mainClass": "STACK.StackFrames",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "StackFrames",
+            "request": "launch",
+            "mainClass": "Array.Stack.StackFrames",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ArrayDemo",
+            "request": "launch",
+            "mainClass": "Array.ArrayDemo",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SwapTwo2",
+            "request": "launch",
+            "mainClass": "SwapTwo2",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SwapTwo",
+            "request": "launch",
+            "mainClass": "SwapTwo",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SwapFour1",
+            "request": "launch",
+            "mainClass": "SwapFour1",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SwapFour",
+            "request": "launch",
+            "mainClass": "SwapFour",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "SwapThree",
+            "request": "launch",
+            "mainClass": "SwapThree",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "NativeMethod",
+            "request": "launch",
+            "mainClass": "NativeMethod",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "TypeConversion",
+            "request": "launch",
+            "mainClass": "TypeConversion",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "swap",
+            "request": "launch",
+            "mainClass": "swap",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Test",
+            "request": "launch",
+            "mainClass": "Test",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "DivisionWithoutVariable",
+            "request": "launch",
+            "mainClass": "DivisionWithoutVariable",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "DivisionUsingVariables",
+            "request": "launch",
+            "mainClass": "DivisionUsingVariables",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "defalutvalues",
+            "request": "launch",
+            "mainClass": "defalutvalues",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "AllErrors",
+            "request": "launch",
+            "mainClass": "AllErrors",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "LocalVaribleError",
+            "request": "launch",
+            "mainClass": "LocalVaribleError",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "RetTypeMisMatch",
+            "request": "launch",
+            "mainClass": "RetTypeMisMatch",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "mismatch",
+            "request": "launch",
+            "mainClass": "mismatch",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "challenges",
+            "request": "launch",
+            "mainClass": "challenges",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "ASCII",
+            "request": "launch",
+            "mainClass": "ASCII",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Debug",
+            "request": "launch",
+            "mainClass": "Debug",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "demo1",
+            "request": "launch",
+            "mainClass": "demo1",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Size",
+            "request": "launch",
+            "mainClass": "Size",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Datatypes2",
+            "request": "launch",
+            "mainClass": "Datatypes2",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "DefaultValues",
+            "request": "launch",
+            "mainClass": "DefaultValues",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "IntegralType",
+            "request": "launch",
+            "mainClass": "IntegralType",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "day6",
+            "request": "launch",
+            "mainClass": "day6",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "DataTypes",
+            "request": "launch",
+            "mainClass": "DataTypes",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Typecasting",
+            "request": "launch",
+            "mainClass": "Typecasting",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "session2",
+            "request": "launch",
+            "mainClass": "session2",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Matrix",
+            "request": "launch",
+            "mainClass": "Matrix",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Debugexample",
+            "request": "launch",
+            "mainClass": "Debugexample",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "AddMatrix",
+            "request": "launch",
+            "mainClass": "AddMatrix",
+            "projectName": "LearnJava_702ed1af"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}

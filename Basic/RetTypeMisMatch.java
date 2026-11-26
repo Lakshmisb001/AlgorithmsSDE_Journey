@@ -1,7 +1,8 @@
 public class RetTypeMisMatch {
     static int add()
     {
-        return "Hello";
+        //return "Hello";
+        return 1;
     }
     public static void main(String[] args){
         System.out.println(add());

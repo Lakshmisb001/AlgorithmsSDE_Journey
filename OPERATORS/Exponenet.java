@@ -1,4 +1,5 @@
-import java.util.*;
+import java.util.*;  // Warning: Not used
+
 public class Exponenet 
 {
     public static void main(String[] args)
@@ -8,6 +9,6 @@ public class Exponenet
 
         double result = Math.pow(base, exponent);
 
-     System.out.println("Result:"+ result);
+        System.out.println("Result:" + result);
     }
 }
